@@ -1,0 +1,54 @@
+[
+  {
+    "api": "local Flask",
+    "mode": "document",
+    "known_page": true,
+    "summary": {
+      "expected_page_hits": 2,
+      "retrieval_responses": 2,
+      "text_evidence_hits": 2,
+      "expected_answer_hits": 2,
+      "completed_answers": 2,
+      "errors": 0,
+      "median_completed_seconds": 168.51
+    },
+    "results": [
+      {
+        "language": "fr",
+        "topic": "scan",
+        "question": "Quel montant figure dans la case « Montant de votre impôt » sur l'avis SPECIMEN ?",
+        "expected_page": 11,
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "returned_pages": [
+          [
+            11,
+            11
+          ]
+        ],
+        "expected_page_returned": true,
+        "expected_answer_in_page_text": true,
+        "answer": "781",
+        "expected_answer_matched": true,
+        "seconds": 167.86
+      },
+      {
+        "language": "en",
+        "topic": "scan",
+        "question": "On the sample tax notice, what amount is shown next to “Montant de votre impôt”?",
+        "expected_page": 11,
+        "model": "Qwen/Qwen2.5-0.5B-Instruct",
+        "returned_pages": [
+          [
+            11,
+            11
+          ]
+        ],
+        "expected_page_returned": true,
+        "expected_answer_in_page_text": true,
+        "answer": "781",
+        "expected_answer_matched": true,
+        "seconds": 169.16
+      }
+    ]
+  }
+]

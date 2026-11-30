@@ -1,5 +1,9 @@
 flask==3.0.3
 requests==2.32.3
-chromadb==0.5.3
-sentence-transformers==3.0.1
-torch==2.3.1
+chromadb>=1.5,<2
+sentence-transformers>=3,<7
+torch>=2.6,<3
+torchvision>=0.21,<1
+transformers>=4.49,<6
+PyMuPDF>=1.23
+langdetect==1.0.9

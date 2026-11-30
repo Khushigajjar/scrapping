@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Issy Assistant</title>
+<title>Municipal Services Assistant</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -73,7 +73,7 @@
 
   /* ── Upload bar ── */
   .upload-bar {
-    display: flex; align-items: center; gap: 10px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
     padding: 10px 24px;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
@@ -94,6 +94,7 @@
   .upload-btn svg { width: 14px; height: 14px; fill: var(--text-muted); flex-shrink: 0; }
   .upload-hint { font-size: 12px; color: var(--text-muted); }
   #pdf-input { display: none; }
+  #pdf-page { width: 8em; }
 
   .upload-status {
     font-size: 12.5px;
@@ -252,8 +253,8 @@
 <header>
   <div class="logo">&#127960;</div>
   <div class="header-text">
-    <h1>Issy Assistant</h1>
-    <p>Issy-les-Moulineaux city guide</p>
+    <h1>Municipal Services Assistant</h1>
+    <p>Issy-les-Moulineaux · Français / English</p>
   </div>
   <div class="status-dot">
     <div class="dot"></div>
@@ -270,14 +271,21 @@
   <select id="doc-select" class="upload-btn" title="Only search this document" style="cursor:pointer;">
     <option value="">All documents</option>
   </select>
+  <select id="mode-select" class="upload-btn" aria-label="Search mode">
+    <option value="text">Indexed text</option>
+    <option value="document">PDF text and tables</option>
+    <option value="vision">PDF vision</option>
+  </select>
+  <input id="pdf-page" type="number" min="1" step="1" placeholder="Page (optional)"
+         aria-label="PDF page number" hidden>
   <div class="upload-status" id="upload-status"></div>
 </div>
 
 <div id="messages">
   <div class="welcome" id="welcome">
     <div class="welcome-icon">&#127960;</div>
-    <h2>Ask me anything</h2>
-    <p>Upload a PDF above, then ask questions about what's inside it &mdash; or just start asking about Issy-les-Moulineaux.</p>
+    <h2>Ask about a municipal document</h2>
+    <p>Choose a document or upload a PDF. Ask in French or English and check the pages returned with your answer.</p>
   </div>
 </div>
 
@@ -301,6 +309,12 @@
   const uploadStatus  = document.getElementById('upload-status');
   const pdfInput      = document.getElementById('pdf-input');
   const docSelect     = document.getElementById('doc-select');
+  const modeSelect    = document.getElementById('mode-select');
+  const pageInput     = document.getElementById('pdf-page');
+  modeSelect.addEventListener('change', () => {
+    pageInput.hidden = modeSelect.value === 'text';
+  });
+  docSelect.addEventListener('change', () => { pageInput.value = ''; });
   let   isLoading     = false;
 
   function displayName(src) {
@@ -329,7 +343,7 @@
     }
   }
 
-  loadDocuments();
+  loadDocuments('190925IssyQuiCompte2019-web.pdf');
 
   function autoResize(el) {
     el.style.height = 'auto';
@@ -385,7 +399,8 @@
         } else if (s.section && s.section !== 'General') {
           label += ` · ${s.section}`;
         }
-        chip.innerHTML = `<span>${label}</span>`;
+        if (s.ocr_used) label += ' · OCR';
+        chip.textContent = label;
         sourcesDiv.appendChild(chip);
       });
       bubble.appendChild(sourcesDiv);
@@ -469,7 +484,12 @@
       const res = await fetch('/chat', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ question: q, source: docSelect.value || null })
+        body: JSON.stringify({
+          question: q,
+          source: docSelect.value || null,
+          mode: modeSelect.value,
+          ...(modeSelect.value !== 'text' && pageInput.value ? { page: Number(pageInput.value) } : {})
+        })
       });
 
       const data = await res.json();
