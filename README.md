@@ -6,7 +6,7 @@
 
 Residents may have to search several webpages, brochures, and scanned notices to find a single answer. We built a self-service assistant that retrieves evidence, answers in the language of the question, and shows the source pages so residents can verify the answer. Issy-les-Moulineaux is the case study. The benchmark uses a historical 2019 brochure.
 
-## What we built
+## What's build
 
 The project started by scraping municipal webpages with Selenium and Beautiful Soup, cleaning the text, and preparing French and English versions. That work produced a separate website index. The current demo serves a PDF index and lets users upload a document, choose how to read it, and ask a question about the whole document or a specific page in the document modes.
 
