@@ -1,0 +1,166 @@
+[
+  {
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "limit": 2,
+    "summary": {
+      "expected_page_hits": 5,
+      "questions": 6
+    },
+    "results": [
+      {
+        "language": "fr",
+        "topic": "tax",
+        "question": "Dans le livret 2019, quel taux de taxe foncière Issy affiche-t-elle ?",
+        "expected_page": 10,
+        "returned_pages": [
+          10,
+          14
+        ],
+        "expected_page_returned": true,
+        "seconds": 49.68
+      },
+      {
+        "language": "en",
+        "topic": "tax",
+        "question": "What property tax rate does the 2019 brochure report for Issy?",
+        "expected_page": 10,
+        "returned_pages": [
+          10,
+          14
+        ],
+        "expected_page_returned": true,
+        "seconds": 30.25
+      },
+      {
+        "language": "fr",
+        "topic": "fees",
+        "question": "D'après le livret, combien paie l'usager pour une heure de crèche ?",
+        "expected_page": 5,
+        "returned_pages": [
+          5,
+          10
+        ],
+        "expected_page_returned": true,
+        "seconds": 22.1
+      },
+      {
+        "language": "en",
+        "topic": "fees",
+        "question": "According to the brochure, how much does a resident pay for one hour of childcare?",
+        "expected_page": 5,
+        "returned_pages": [
+          10,
+          16
+        ],
+        "expected_page_returned": false,
+        "seconds": 22.15
+      },
+      {
+        "language": "fr",
+        "topic": "contact",
+        "question": "Dans le livret, à quelle adresse se trouve le Service des Impôts des Particuliers ?",
+        "expected_page": 16,
+        "returned_pages": [
+          4,
+          16
+        ],
+        "expected_page_returned": true,
+        "seconds": 28.68
+      },
+      {
+        "language": "en",
+        "topic": "contact",
+        "question": "What street address does the brochure give for the individual tax office?",
+        "expected_page": 16,
+        "returned_pages": [
+          16,
+          10
+        ],
+        "expected_page_returned": true,
+        "seconds": 30.82
+      }
+    ]
+  },
+  {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "limit": 2,
+    "summary": {
+      "expected_page_hits": 5,
+      "questions": 6
+    },
+    "results": [
+      {
+        "language": "fr",
+        "topic": "tax",
+        "question": "Dans le livret 2019, quel taux de taxe foncière Issy affiche-t-elle ?",
+        "expected_page": 10,
+        "returned_pages": [
+          10,
+          12
+        ],
+        "expected_page_returned": true,
+        "seconds": 17.05
+      },
+      {
+        "language": "en",
+        "topic": "tax",
+        "question": "What property tax rate does the 2019 brochure report for Issy?",
+        "expected_page": 10,
+        "returned_pages": [
+          9,
+          12
+        ],
+        "expected_page_returned": false,
+        "seconds": 4.52
+      },
+      {
+        "language": "fr",
+        "topic": "fees",
+        "question": "D'après le livret, combien paie l'usager pour une heure de crèche ?",
+        "expected_page": 5,
+        "returned_pages": [
+          5,
+          10
+        ],
+        "expected_page_returned": true,
+        "seconds": 5.24
+      },
+      {
+        "language": "en",
+        "topic": "fees",
+        "question": "According to the brochure, how much does a resident pay for one hour of childcare?",
+        "expected_page": 5,
+        "returned_pages": [
+          5,
+          14
+        ],
+        "expected_page_returned": true,
+        "seconds": 2.76
+      },
+      {
+        "language": "fr",
+        "topic": "contact",
+        "question": "Dans le livret, à quelle adresse se trouve le Service des Impôts des Particuliers ?",
+        "expected_page": 16,
+        "returned_pages": [
+          4,
+          16
+        ],
+        "expected_page_returned": true,
+        "seconds": 2.88
+      },
+      {
+        "language": "en",
+        "topic": "contact",
+        "question": "What street address does the brochure give for the individual tax office?",
+        "expected_page": 16,
+        "returned_pages": [
+          16,
+          12
+        ],
+        "expected_page_returned": true,
+        "seconds": 2.84
+      }
+    ]
+  }
+]

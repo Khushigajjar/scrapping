@@ -1,0 +1,18 @@
+{
+  "language": "fr",
+  "topic": "scan",
+  "question": "Quel montant figure dans la case « Montant de votre impôt » sur l'avis SPECIMEN ?",
+  "expected_page": 11,
+  "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "returned_pages": [
+    [
+      11,
+      11
+    ]
+  ],
+  "expected_page_returned": true,
+  "answer": " 781",
+  "expected_answer_matched": true,
+  "seconds": 303.35,
+  "page_image_max_edge": 1024
+}

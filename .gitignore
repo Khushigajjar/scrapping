@@ -1,0 +1,20 @@
+/.bench_tessdata/
+/.bench_vision_model/
+
+# Python environments and generated caches
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Local PDF uploads
+/issy_data_pdf/*
+!/issy_data_pdf/190925IssyQuiCompte2019-web.pdf

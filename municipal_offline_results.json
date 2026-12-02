@@ -1,0 +1,349 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "runtime": "Offline Transformers CPU via Flask test client",
+  "ocr": "disabled",
+  "runs": [
+    {
+      "mode": "text",
+      "page_hits": 6,
+      "answer_hits": 2,
+      "completed_answers": 6,
+      "median_seconds": 148.975,
+      "results": [
+        {
+          "language": "fr",
+          "topic": "tax",
+          "question": "Dans le livret 2019, quel taux de taxe foncière Issy affiche-t-elle ?",
+          "expected_page": 10,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              10,
+              11
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "Le taux de taxe foncière pour la ville d'Issy-les-Moulineaux, selon le Livrelet 2019, est de 14,24 %.",
+          "expected_answer_matched": true,
+          "seconds": 176.46
+        },
+        {
+          "language": "en",
+          "topic": "tax",
+          "question": "What property tax rate does the 2019 brochure report for Issy?",
+          "expected_page": 10,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              10,
+              11
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "The 2019 brochure reports a property tax rate of 14.24% for Issy.",
+          "expected_answer_matched": true,
+          "seconds": 84.46
+        },
+        {
+          "language": "fr",
+          "topic": "fees",
+          "question": "D'après le livret, combien paie l'usager pour une heure de crèche ?",
+          "expected_page": 5,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              15,
+              16
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "6 014 123 8000",
+          "expected_answer_matched": false,
+          "seconds": 137.56
+        },
+        {
+          "language": "en",
+          "topic": "fees",
+          "question": "According to the brochure, how much does a resident pay for one hour of childcare?",
+          "expected_page": 5,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              14,
+              14
+            ],
+            [
+              5,
+              5
+            ],
+            [
+              15,
+              16
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "1,71 €",
+          "expected_answer_matched": false,
+          "seconds": 150.25
+        },
+        {
+          "language": "fr",
+          "topic": "contact",
+          "question": "Dans le livret, à quelle adresse se trouve le Service des Impôts des Particuliers ?",
+          "expected_page": 16,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              16,
+              16
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "Place d'Alembert 92131 Issy-les-Moulineaux Cedex",
+          "expected_answer_matched": false,
+          "seconds": 147.7
+        },
+        {
+          "language": "en",
+          "topic": "contact",
+          "question": "What street address does the brochure give for the individual tax office?",
+          "expected_page": 16,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              16,
+              16
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "Place d'Alembert",
+          "expected_answer_matched": false,
+          "seconds": 324.93
+        }
+      ]
+    },
+    {
+      "mode": "document",
+      "page_hits": 5,
+      "answer_hits": 2,
+      "completed_answers": 6,
+      "median_seconds": 383.81,
+      "results": [
+        {
+          "language": "fr",
+          "topic": "tax",
+          "question": "Dans le livret 2019, quel taux de taxe foncière Issy affiche-t-elle ?",
+          "expected_page": 10,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "Le taux de taxe foncière affiché dans le Livrelet 2019 pour Issy-les-Moulineaux est de 14,24%.",
+          "expected_answer_matched": true,
+          "seconds": 199.19
+        },
+        {
+          "language": "en",
+          "topic": "tax",
+          "question": "What property tax rate does the 2019 brochure report for Issy?",
+          "expected_page": 10,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              10,
+              10
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "The 2019 brochure reports a tax rate of 14.24%.",
+          "expected_answer_matched": true,
+          "seconds": 447.92
+        },
+        {
+          "language": "fr",
+          "topic": "fees",
+          "question": "D'après le livret, combien paie l'usager pour une heure de crèche ?",
+          "expected_page": 5,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              5,
+              5
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "1,71",
+          "expected_answer_matched": false,
+          "seconds": 247.97
+        },
+        {
+          "language": "en",
+          "topic": "fees",
+          "question": "According to the brochure, how much does a resident pay for one hour of childcare?",
+          "expected_page": 5,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              10,
+              10
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "expected_page_returned": false,
+          "answer": "The brochure states that \"Le montant de la base d'imposition, un changement de propriétaire, les abattements pour charge de famille, les exonérations...\". This refers to the cost of providing childcare. The",
+          "expected_answer_matched": false,
+          "seconds": 470.94
+        },
+        {
+          "language": "fr",
+          "topic": "contact",
+          "question": "Dans le livret, à quelle adresse se trouve le Service des Impôts des Particuliers ?",
+          "expected_page": 16,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              4,
+              4
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "Le Service des Impôts des Particuliers est situé à 8h45 à 12h et de 13h30 à 16h15 et de 1, place d'Ale",
+          "expected_answer_matched": false,
+          "seconds": 320.04
+        },
+        {
+          "language": "en",
+          "topic": "contact",
+          "question": "What street address does the brochure give for the individual tax office?",
+          "expected_page": 16,
+          "model": "Qwen/Qwen2.5-0.5B-Instruct",
+          "returned_pages": [
+            [
+              16,
+              16
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "expected_page_returned": true,
+          "answer": "Place d'Alembert",
+          "expected_answer_matched": false,
+          "seconds": 447.58
+        }
+      ]
+    }
+  ]
+}
